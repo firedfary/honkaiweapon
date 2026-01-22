@@ -1,0 +1,3 @@
+displayName = honkai weapon
+author = firedfary
+version = 0.1

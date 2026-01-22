@@ -1,0 +1,66 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\Users\\fired\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\honkaiweapon\\honkaiweapon.csproj": {}
+  },
+  "projects": {
+    "C:\\Users\\fired\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\honkaiweapon\\honkaiweapon.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\fired\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\honkaiweapon\\honkaiweapon.csproj",
+        "projectName": "honkaiweapon",
+        "projectPath": "C:\\Users\\fired\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\honkaiweapon\\honkaiweapon.csproj",
+        "packagesPath": "C:\\Users\\fired\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\fired\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\honkaiweapon\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\fired\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.416/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
