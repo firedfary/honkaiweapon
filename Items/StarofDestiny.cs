@@ -28,7 +28,7 @@ namespace honkaiweapon.Items
             Item.rare = ItemRarityID.Pink; // 稀有度
             Item.UseSound = SoundID.Item1; // 使用音效
             Item.autoReuse = true; // 自动连击
-            // Item.shoot = ModContent.ProjectileType<Projectiles.StarEnergy>(); // 发射弹幕
+            Item.shoot = ModContent.ProjectileType<Projectiles.StarEnergy>(); // 发射弹幕
             Item.shootSpeed = 12f; // 弹幕速度
         }
 

@@ -4,3 +4,5 @@ Items: {
 		Tooltip: ""
 	}
 }
+
+Projectiles.StarEnergy.DisplayName: Star Energy
