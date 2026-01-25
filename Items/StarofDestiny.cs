@@ -2,16 +2,16 @@ using Terraria;
 using Terraria.ID;
 using Terraria.ModLoader;
 
-namespace honkaiweapon.Items.Weapons
+namespace honkaiweapon.Items
 {
     public class StarofDestiny : ModItem
     {
-        public override void SetStaticDefaults()
-        {
-            // 显示名称和描述
-            DisplayName.SetDefault("星穹撕裂");
-            Tooltip.SetDefault("来自崩坏3的武器\n挥舞时发射星穹能量");
-        }
+        // public override void SetStaticDefaults()
+        // {
+        //     // 显示名称和描述
+        //     DisplayName.SetDefault("星穹撕裂");
+        //     Tooltip.SetDefault("来自崩坏3的武器\n挥舞时发射星穹能量");
+        // }
 
         public override void SetDefaults()
         {
@@ -28,7 +28,7 @@ namespace honkaiweapon.Items.Weapons
             Item.rare = ItemRarityID.Pink; // 稀有度
             Item.UseSound = SoundID.Item1; // 使用音效
             Item.autoReuse = true; // 自动连击
-            Item.shoot = ModContent.ProjectileType<Projectiles.StarEnergy>(); // 发射弹幕
+            // Item.shoot = ModContent.ProjectileType<Projectiles.StarEnergy>(); // 发射弹幕
             Item.shootSpeed = 12f; // 弹幕速度
         }
 
@@ -36,9 +36,9 @@ namespace honkaiweapon.Items.Weapons
         {
             // 合成配方
             Recipe recipe = CreateRecipe();
-            recipe.AddIngredient(ItemID.HellstoneBar, 15);
-            recipe.AddIngredient(ItemID.SoulofLight, 10);
-            recipe.AddTile(TileID.MythrilAnvil);
+            recipe.AddIngredient(ItemID.StoneBlock, 15);
+            // recipe.AddIngredient(ItemID.SoulofLight, 10);
+            recipe.AddTile(TileID.WorkBenches);
             recipe.Register();
         }
     }
