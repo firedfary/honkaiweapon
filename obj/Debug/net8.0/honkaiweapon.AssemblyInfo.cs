@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("honkaiweapon")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+58dd49c4464dd2b4ecd6612b68778c5ab98c8710")]
 [assembly: System.Reflection.AssemblyProductAttribute("honkaiweapon")]
 [assembly: System.Reflection.AssemblyTitleAttribute("honkaiweapon")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
